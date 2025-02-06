@@ -1,0 +1,39 @@
+UCB Pharma S.A.
+Manutacturer:
+Ucb
+Chemin du Foriest
+B-1420 Bralne L#Alleud
+(Belgium)
+SHIP 1O
+SOLD 1O:
+H.Essers warehouse
+Willem Dreeslaan 1
+UCB PHARMA SA
+1804 Zemst-Eppegem
+CHEMIN DU FORIEST
+1420 BRAINE LALLEUD
+Material Description
+KEPPRA DG 500MG 60TAB T
+Customer Material Ret.
+Delivery Number
+82690530
+Material Number
+51-4766-65
+Batch Number
+297429
+Gross Weight:
+149.600 kg
+Warehouse lemperature conditions
+Net Weight:
+129.600 kg
+15-26C(59-71F
+Tare Weight
+20.000 kg
+Transport Conditions
+Uncontrolled
+Explse Before Date
+Quantity
+30 Nov 2022
+1.920 Each
+Handling Unit No (SSCC}:
+(00)154137876071392636
