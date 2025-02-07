@@ -2,3 +2,6 @@ numpy~=1.26.4
 opencv-python~=4.11.0.86
 matplotlib~=3.9.4
 paddleocr~=2.9.1
+fastapi
+python-multipart
+uvicorn
