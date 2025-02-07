@@ -5,7 +5,7 @@ import cv2
 ocr = PaddleOCR(use_angle_cls=True, lang='en')
 
 # Path to the image file
-image_path = 'img/20180828_094757.jpg'
+image_path = 'img/DSCN5878.jpg'
 
 # Read the image
 image = cv2.imread(image_path)
@@ -24,7 +24,7 @@ for line in result:
 extracted_text_str = '\n'.join(extracted_text)
 
 # Save the extracted text to a text file
-output_text_file = 'extracted_text.txt2'
+output_text_file = 'extracted_text.txt3'
 with open(output_text_file, 'w') as file:
     file.write(extracted_text_str)
 
