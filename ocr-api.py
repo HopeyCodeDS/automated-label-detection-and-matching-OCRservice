@@ -12,7 +12,6 @@ app = FastAPI()
 # Initialize PaddleOCR
 ocr = PaddleOCR(use_angle_cls=True, lang='en')
 
-
 @app.post("/ocr")
 async def perform_ocr(file: UploadFile = File(...)):
     try:
@@ -46,6 +45,9 @@ async def perform_ocr(file: UploadFile = File(...)):
         traceback.print_exc()  # Print full error traceback
         raise HTTPException(status_code=500, detail=str(e))
 
+@app.get("/health")
+async def health_check():
+    return {"status": "healthy"}
 
 if __name__ == "__main__":
     uvicorn.run(app, host="0.0.0.0", port=8000)
