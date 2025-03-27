@@ -11,7 +11,7 @@ ocr = PaddleOCR(use_angle_cls=True, lang='en')
 @app.post("/ocr")
 async def perform_ocr(file: UploadFile = File(...)):
     # Save the uploaded file temporarily
-    image_path = "img/DSCN5878.jpg"
+    image_path = "img/UCB_2.JPG"
     with open(image_path, "wb") as buffer:
         buffer.write(await file.read())
 
