@@ -16,11 +16,11 @@ The OCR Microservice is a lightweight, FastAPI-based application that extracts t
 
 **Description:** Processes an uploaded image and extracts text using OCR.
 
-**Request:**
+**Example Request:**
 - **Form Data:**
   - `file`: Image file (JPG, PNG, etc.)
 
-**Response:**
+**Example Response:**
 ```json
 {
   "text": ["Extracted text line 1", "Extracted text line 2"]
