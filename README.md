@@ -91,5 +91,4 @@ The microservice can be deployed on Azure Container Apps or Azure App Service us
    az containerapp create --name ocr-microservice --resource-group <resource-group> --image <acr-login-server>/ocr-microservice:latest --cpu 0.5 --memory 1Gi --min-replicas 1 --max-replicas 5
    ```
 NB: The ocr model service was hosted on azure with a private azure account via the Azure CLI for the period of this project.
-For any issues, please open a GitHub issue or contact the maintainer.
 
