@@ -81,14 +81,4 @@ The OCR Microservice is a lightweight, FastAPI-based application that extracts t
    ```
 
 ### Deploying on Azure
-The microservice can be deployed on Azure Container Apps or Azure App Service using the following steps:
-1. Push the Docker image to Azure Container Registry:
-   ```sh
-   az acr build --registry <acr-name> --image ocr-microservice:latest .
-   ```
-2. Deploy to Azure Container Apps:
-   ```sh
-   az containerapp create --name ocr-microservice --resource-group <resource-group> --image <acr-login-server>/ocr-microservice:latest --cpu 0.5 --memory 1Gi --min-replicas 1 --max-replicas 5
-   ```
-NB: The ocr model service was hosted on azure with a private azure account via the Azure CLI for the period of this project.
-
+During this project, the microservice was dockerized and hosted on Azure Container App with a private azure account via the Azure CLI.
