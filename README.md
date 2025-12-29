@@ -1,10 +1,9 @@
 # OCR Microservice
 
 <div align="center">
-
-![Java](https://img.shields.io/badge/Java-21-blue?logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.0-brightgreen?logo=springboot)
-![Gradle](https://img.shields.io/badge/Gradle-7.0-blueviolet?logo=gradle)
+  
+![Python](https://img.shields.io/badge/Python-3.9-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14-blue?logo=postgresql)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
@@ -59,8 +58,8 @@ The OCR Microservice is a lightweight, FastAPI-based application that extracts t
 ### Running Locally
 1. Clone the repository:
    ```sh
-   git clone https://gitlab.com/kdg-ti/the-lab/teams-24-25/ovf-lab/python-ocr.git
-   cd python-ocr
+   git clone https://github.com/HopeyCodeDS/automated-label-detection-and-matching-OCRservice.git
+   cd automated-label-detection-and-matching-OCRservice
    ```
 2. Create a virtual environment and activate it:
    ```sh
